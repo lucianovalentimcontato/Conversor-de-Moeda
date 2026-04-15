@@ -39,13 +39,17 @@ input {
     height: 48px;
     width: 100%;
     margin-bottom: 24px;
-    appearance: none;
-    /*faz a seta lateral do select sumir*/
+    appearance: none; /*faz a seta lateral do select sumir*/
     padding-left: 18px;
     font-weight: 700;
     font-size: 16px;
     color: #555555;
     cursor: pointer;
+}
+
+input::placeholder {
+  color: rgb(160, 158, 158);
+  opacity: 15; /* Necessário para Firefox */
 }
 
 button {
@@ -91,25 +95,31 @@ section {
     height: 30px;
 }
 
+ /* imagem do Brasil */
 .real-img {
     height: 50px;
     margin: 10px auto;
+    filter: drop-shadow(3px 3px 3px rgba(70, 69, 69, 0.5));
 }
 
 /* currency significa moeda */
-.currency-img {
+/* imagem dos Estados Unidos */
+.currency-img { 
     height: 50px;
     margin: 10px auto;
-    
-    /* display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 4px; */
+    filter: drop-shadow(4px 4px 4px rgba(70, 69, 69, 0.5));
 }
-
-.currency {
+    
+ .currency {
     color: #777777;
     font-size: 14px;
+
+}
+
+.currency-value-to-convert{
+color:#555555;
+font-weight: 700;
+font-size: 20px;
 
 }
 
