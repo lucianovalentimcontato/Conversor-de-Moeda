@@ -45,7 +45,7 @@ if(currencySelect.value == "dolar"){
 
 if(currencySelect.value == "euro"){
     currencyName.innerHTML = "Euro"
-    currencyImage.src = "./assets/img/euro.png"
+    currencyImage.src = "./assets/img/euro.PNG"
 }
 
 convertValues() // faz a conversão da moeda ao mudar a bandeira.
